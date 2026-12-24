@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: 3n-company
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ROOM_CODE
+        value: 3n1234

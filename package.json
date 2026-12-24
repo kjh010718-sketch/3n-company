@@ -1,0 +1,1 @@
+{"description":"3N company - 셋이서 로블록스 맵 공동작업 사이트","engines":{"node":">=22.5.0"},"main":"server.js","name":"3n-company","scripts":{"start":"node server.js"},"version":"1.0.0"}
